@@ -110,7 +110,7 @@ A clean payment flow built with Freighter Wallet, Next.js, and the Stellar SDK.
 
 ## `03 // Stack`
 
-<table>
+<table align="center">
   <tr>
     <td align="center" valign="top" colspan="2">
       <sub><b>LANGUAGES &amp; FRAMEWORKS</b></sub>
