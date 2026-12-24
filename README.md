@@ -8,7 +8,7 @@
 
 [![X](https://img.shields.io/badge/@nicravesh-0D1117?style=for-the-badge&logo=x&logoColor=white)](https://x.com/nicravesh
 )
-[![Linktree](https://img.shields.io/badge/Linktree-5EEAD4?style=for-the-badge&logo=linktree&logoColor=0D1117)](https://linktr.ee/bybardia)
+[![Linktree](https://img.shields.io/badge/Linktree-5EEAD4?style=for-the-badge&logo=linktree&logoColor=0D1117)](https://linktr.ee/nicravesh)
 [![Followers](https://img.shields.io/github/followers/bybardia?style=for-the-badge&logo=github&logoColor=white&label=FOLLOWERS&labelColor=0D1117&color=A78BFA)](https://github.com/bybardia?tab=followers)
 [![Profile views](https://komarev.com/ghpvc/?username=bybardia&style=for-the-badge&label=PROFILE+VIEWS&color=58A6FF)](https://github.com/bybardia)
 
@@ -37,6 +37,17 @@ I learn by pulling systems apart, understanding the layers, and building somethi
 <tr>
 <td width="50%" valign="top">
 
+### 🔥 [Inferno](https://github.com/bybardia/inferno)
+
+**Dante's nine circles, live in the browser**
+
+A 98-second film drawn in real time on your graphics card. The figures are sculpted in code and the soundtrack is synthesized from scratch. **[Watch it live →](https://bybardia.github.io/inferno/)**
+
+`JavaScript` `Three.js` `GLSL` `Node.js`
+
+</td>
+<td width="50%" valign="top">
+
 ### 🛡️ [Aegis](https://github.com/bybardia/aegis-support-agent)
 
 **Trust-gated AI support agent**
@@ -46,6 +57,8 @@ A multi-agent pipeline that grounds replies in policy, evaluates its own output,
 `Python` `Gemini` `MCP` `Pydantic`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🌊 [Aqua](https://github.com/bybardia/aqua-money-streaming)
@@ -55,6 +68,17 @@ A multi-agent pipeline that grounds replies in policy, evaluates its own output,
 An onchain application for streaming payments per second — designed for salaries, subscriptions, and vesting on Stellar Soroban.
 
 `TypeScript` `Next.js` `Stellar` `Soroban`
+
+</td>
+<td width="50%" valign="top">
+
+### 🎁 [Repo Wrapped](https://github.com/bybardia/repo-wrapped)
+
+**A repo's last 12 months as a story**
+
+Paste a public GitHub repository URL and get a nine-card story you can share. It runs in the browser, with no backend or token. **[Try it →](https://bybardia.github.io/repo-wrapped/)**
+
+`TypeScript` `React` `Vite`
 
 </td>
 </tr>
@@ -84,41 +108,44 @@ A clean payment flow built with Freighter Wallet, Next.js, and the Stellar SDK.
 </tr>
 </table>
 
-## 03 // Stack
+## `03 // Stack`
 
 <table>
+  <tr>
+    <td align="center" valign="top" colspan="2">
+      <sub><b>LANGUAGES &amp; FRAMEWORKS</b></sub>
+      <br><br>
+      <table>
+        <tr>
+          <td align="center" width="84"><img src="https://skillicons.dev/icons?i=python&theme=dark" width="56" /><br><sub>Python</sub></td>
+          <td align="center" width="84"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="56" /><br><sub>TypeScript</sub></td>
+          <td align="center" width="84"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="56" /><br><sub>JavaScript</sub></td>
+          <td align="center" width="84"><img src="https://skillicons.dev/icons?i=rust&theme=dark" width="56" /><br><sub>Rust</sub></td>
+          <td align="center" width="84"><img src="https://skillicons.dev/icons?i=java&theme=dark" width="56" /><br><sub>Java</sub></td>
+          <td align="center" width="84"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="56" /><br><sub>Node.js</sub></td>
+        </tr>
+        <tr>
+          <td align="center" width="84"><img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="56" /><br><sub>Next.js</sub></td>
+          <td align="center" width="84"><img src="https://skillicons.dev/icons?i=react&theme=dark" width="56" /><br><sub>React</sub></td>
+          <td align="center" width="84"><img src="https://skillicons.dev/icons?i=threejs&theme=dark" width="56" /><br><sub>Three.js</sub></td>
+          <td align="center" width="84"><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="56" /><br><sub>Tailwind</sub></td>
+          <td align="center" width="84"><img src="https://skillicons.dev/icons?i=html&theme=dark" width="56" /><br><sub>HTML</sub></td>
+          <td align="center" width="84"><img src="https://skillicons.dev/icons?i=css&theme=dark" width="56" /><br><sub>CSS</sub></td>
+        </tr>
+      </table>
+    </td>
+  </tr>
   <tr>
     <td align="center" valign="top">
       <sub><b>SYSTEMS &amp; TOOLS</b></sub>
       <br><br>
       <table>
         <tr>
-          <td align="center" width="90"><img src="https://skillicons.dev/icons?i=linux&theme=dark" width="56" /><br><sub>Linux</sub></td>
-          <td align="center" width="90"><img src="https://skillicons.dev/icons?i=bash&theme=dark" width="56" /><br><sub>Bash</sub></td>
-          <td align="center" width="90"><img src="https://skillicons.dev/icons?i=docker&theme=dark" width="56" /><br><sub>Docker</sub></td>
-        </tr>
-        <tr>
-          <td align="center" width="90"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="56" /><br><sub>Git</sub></td>
-          <td align="center" width="90"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="56" /><br><sub>GitHub</sub></td>
-          <td align="center" width="90"></td>
-        </tr>
-      </table>
-    </td>
-    <td align="center" valign="top">
-      <sub><b>LANGUAGES &amp; FRAMEWORKS</b></sub>
-      <br><br>
-      <table>
-        <tr>
-          <td align="center" width="90"><img src="https://skillicons.dev/icons?i=python&theme=dark" width="56" /><br><sub>Python</sub></td>
-          <td align="center" width="90"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="56" /><br><sub>TypeScript</sub></td>
-          <td align="center" width="90"><img src="https://skillicons.dev/icons?i=rust&theme=dark" width="56" /><br><sub>Rust</sub></td>
-          <td align="center" width="90"><img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="56" /><br><sub>Next.js</sub></td>
-        </tr>
-        <tr>
-          <td align="center" width="90"><img src="https://skillicons.dev/icons?i=java&theme=dark" width="56" /><br><sub>Java</sub></td>
-          <td align="center" width="90"><img src="https://skillicons.dev/icons?i=html&theme=dark" width="56" /><br><sub>HTML</sub></td>
-          <td align="center" width="90"><img src="https://skillicons.dev/icons?i=css&theme=dark" width="56" /><br><sub>CSS</sub></td>
-          <td align="center" width="90"></td>
+          <td align="center" width="84"><img src="https://skillicons.dev/icons?i=linux&theme=dark" width="56" /><br><sub>Linux</sub></td>
+          <td align="center" width="84"><img src="https://skillicons.dev/icons?i=bash&theme=dark" width="56" /><br><sub>Bash</sub></td>
+          <td align="center" width="84"><img src="https://skillicons.dev/icons?i=docker&theme=dark" width="56" /><br><sub>Docker</sub></td>
+          <td align="center" width="84"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="56" /><br><sub>Git</sub></td>
+          <td align="center" width="84"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="56" /><br><sub>GitHub</sub></td>
         </tr>
       </table>
     </td>
@@ -127,8 +154,8 @@ A clean payment flow built with Freighter Wallet, Next.js, and the Stellar SDK.
       <br><br>
       <table>
         <tr>
-          <td align="center" width="90"><img src="https://cdn.simpleicons.org/stellar/white" width="50" /><br><sub>Stellar</sub></td>
-          <td align="center" width="90"><img src="./soroban.svg" width="50" /><br><sub>Soroban</sub></td>
+          <td align="center" width="84"><img src="https://cdn.simpleicons.org/stellar/white" width="50" /><br><sub>Stellar</sub></td>
+          <td align="center" width="84"><img src="./soroban.svg" width="50" /><br><sub>Soroban</sub></td>
         </tr>
       </table>
     </td>
@@ -142,6 +169,7 @@ A clean payment flow built with Freighter Wallet, Next.js, and the Stellar SDK.
 <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph" />
 
 </div>
+
 ---
 
 <div align="center">
